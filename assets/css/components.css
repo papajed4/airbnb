@@ -1,0 +1,533 @@
+/* ==========================================================
+   Airbnb UI Clone
+   Reusable Components
+   Author: Yesuf Bello Bala
+========================================================== */
+
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+    position:sticky;
+    top:0;
+    left:0;
+    width:100%;
+    background:var(--white);
+    border-bottom:1px solid var(--gray-200);
+    z-index:1000;
+}
+
+.nav-container{
+    width:min(95%,1440px);
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    height:80px;
+}
+
+.logo img{
+    width:110px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:2rem;
+}
+
+.nav-links a{
+    font-size:.95rem;
+    font-weight:500;
+    transition:var(--transition);
+}
+
+.nav-links a:hover{
+    color:var(--primary);
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.profile-menu{
+    display:flex;
+    align-items:center;
+    gap:.8rem;
+
+    padding:8px 14px;
+
+    border:1px solid var(--gray-300);
+    border-radius:999px;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.profile-menu:hover{
+    box-shadow:var(--shadow-sm);
+}
+
+/* ===========================
+   Search Bar
+=========================== */
+
+.search-box{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    max-width:850px;
+
+    margin:35px auto;
+
+    background:var(--white);
+
+    border:1px solid var(--gray-200);
+
+    border-radius:999px;
+
+    box-shadow:var(--shadow-sm);
+
+    overflow:hidden;
+}
+
+.search-item{
+
+    flex:1;
+
+    padding:16px 24px;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.search-item:hover{
+    background:var(--gray-100);
+}
+
+.search-item small{
+    display:block;
+    color:var(--gray-400);
+    font-size:.8rem;
+}
+
+.search-btn{
+
+    width:52px;
+    height:52px;
+
+    margin-right:8px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:var(--white);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.search-btn:hover{
+    background:var(--primary-hover);
+}
+
+/* ===========================
+   Categories
+=========================== */
+
+.category-bar{
+
+    display:flex;
+    gap:2rem;
+
+    overflow-x:auto;
+
+    padding:20px 0;
+
+    border-bottom:1px solid var(--gray-200);
+}
+
+.category{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    gap:.5rem;
+
+    min-width:70px;
+
+    cursor:pointer;
+
+    opacity:.65;
+
+    transition:var(--transition);
+}
+
+.category:hover,
+.category.active{
+
+    opacity:1;
+
+    color:var(--black);
+}
+
+.category i{
+    font-size:1.4rem;
+}
+
+/* ===========================
+   Property Grid
+=========================== */
+
+.property-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+
+    gap:2rem;
+
+    margin-top:40px;
+}
+
+/* ===========================
+   Property Card
+=========================== */
+
+.property-card{
+
+    position:relative;
+
+    cursor:pointer;
+}
+
+.property-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:18px;
+}
+
+.property-image img{
+
+    height:280px;
+
+    object-fit:cover;
+
+    transition:.45s;
+}
+
+.property-card:hover img{
+    transform:scale(1.05);
+}
+
+.favorite{
+
+    position:absolute;
+
+    top:15px;
+    right:15px;
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.95);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    box-shadow:var(--shadow-sm);
+}
+
+.property-info{
+    margin-top:15px;
+}
+
+.property-top{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:6px;
+}
+
+.property-title{
+    font-weight:600;
+}
+
+.property-location,
+.property-date{
+
+    color:var(--gray-400);
+
+    font-size:.9rem;
+}
+
+.property-price{
+
+    margin-top:8px;
+
+    font-weight:600;
+}
+
+/* ===========================
+   Rating Badge
+=========================== */
+
+.rating{
+
+    display:flex;
+    align-items:center;
+    gap:.3rem;
+
+    font-size:.9rem;
+}
+
+/* ===========================
+   Host Card
+=========================== */
+
+.host-card{
+
+    display:flex;
+    align-items:center;
+
+    gap:1rem;
+
+    padding:1.5rem 0;
+}
+
+.host-card img{
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+/* ===========================
+   Review Card
+=========================== */
+
+.review-card{
+
+    padding:1.5rem;
+
+    border:1px solid var(--gray-200);
+
+    border-radius:18px;
+}
+
+.review-user{
+
+    display:flex;
+    align-items:center;
+
+    gap:1rem;
+
+    margin-bottom:1rem;
+}
+
+.review-user img{
+
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+}
+
+/* ===========================
+   Reservation Card
+=========================== */
+
+.reservation-card{
+
+    position:sticky;
+    top:110px;
+
+    padding:1.8rem;
+
+    border:1px solid var(--gray-200);
+
+    border-radius:22px;
+
+    box-shadow:var(--shadow-md);
+
+    background:var(--white);
+}
+
+.reserve-price{
+
+    font-size:1.5rem;
+    font-weight:700;
+
+    margin-bottom:1rem;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.footer{
+
+    margin-top:80px;
+
+    border-top:1px solid var(--gray-200);
+
+    padding:40px 0;
+
+    background:var(--gray-100);
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:2rem;
+}
+
+.footer-column h4{
+
+    margin-bottom:1rem;
+}
+
+.footer-column ul{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:.8rem;
+}
+
+.footer-column a:hover{
+    color:var(--primary);
+}
+
+.footer-bottom{
+
+    margin-top:40px;
+
+    padding-top:20px;
+
+    border-top:1px solid var(--gray-300);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:1rem;
+
+    font-size:.9rem;
+}
+
+/* ===========================
+   Section Titles
+=========================== */
+
+.section-title{
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    margin-bottom:2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Navbar Extras
+=========================== */
+
+.host-link{
+    font-size:.95rem;
+    font-weight:600;
+}
+
+.host-link:hover{
+    color:var(--primary);
+}
+
+.icon-btn{
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:transparent;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.icon-btn:hover{
+    background:var(--gray-100);
+}
+
+.profile-avatar{
+
+    width:34px;
+    height:34px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+.profile-menu span{
+
+    font-size:.9rem;
+
+    font-weight:500;
+
+    white-space:nowrap;
+}
+
+.search-box{
+
+    width:430px;
+    height:66px;
+}

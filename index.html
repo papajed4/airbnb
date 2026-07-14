@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ===========================
+         Meta
+    ============================ -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Airbnb | Vacation Homes & Experiences</title>
+
+    <!-- ===========================
+         Favicon
+    ============================ -->
+
+    <link rel="icon" href="https://a0.muscache.com/favicon.ico">
+
+    <!-- ===========================
+         Tailwind CSS (Responsive Only)
+    ============================ -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ===========================
+         Favicon Icons
+    ============================ -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+
+    <!-- ===========================
+         Stylesheets
+    ============================ -->
+
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+                NAVBAR
+========================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+
+            <a href="index.html" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Airbnb_Logo_Bélo.svg" alt="Airbnb Logo">
+            </a>
+
+
+            <!-- Search -->
+
+            <div class="search-box hidden lg:flex">
+
+                <div class="search-item">
+                    <strong>Anywhere</strong>
+                </div>
+
+                <div class="search-item">
+                    <strong>Any week</strong>
+                </div>
+
+                <div class="search-item flex items-center justify-between">
+
+                    <div>
+                        <small>Add guests</small>
+                    </div>
+
+                    <button class="search-btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Side -->
+
+            <div class="nav-actions">
+
+                <a  href="auth.html" class="host-link hidden lg:block">
+                    Become a host
+                </a>
+
+                <button class="icon-btn">
+                    <i class="fa-solid fa-globe"></i>
+                </button>
+
+                <button class="profile-menu" >
+
+                    <i class="fa-solid fa-bars"></i>
+
+                    <img src="https://i.pravatar.cc/150?img=12" alt="Profile" class="profile-avatar">
+
+                    <span class="hidden xl:block">
+                        Yesuf Bello Bala
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+            SEARCH & FILTER SECTION
+========================================== -->
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <!-- Top Tabs -->
+
+            <div class="top-tabs">
+
+                <button class="tab active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Homes</span>
+                </button>
+
+                <button class="tab">
+                    <i class="fa-solid fa-ticket"></i>
+                    <span>Experiences</span>
+                </button>
+
+                <button class="tab">
+                    <i class="fa-solid fa-concierge-bell"></i>
+                    <span>Services</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            CATEGORY SECTION
+========================================== -->
+
+    <section class="category-section">
+
+        <div class="container">
+
+            <div class="category-wrapper">
+
+                <button class="category-arrow">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="category-bar">
+
+                    <div class="category active">
+                        <i class="fa-solid fa-water"></i>
+                        <span>Lakefront</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-mountain"></i>
+                        <span>Amazing Views</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-tree"></i>
+                        <span>Cabins</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-umbrella-beach"></i>
+                        <span>Beachfront</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-fire"></i>
+                        <span>Trending</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Tiny Homes</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-person-swimming"></i>
+                        <span>Pools</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-campground"></i>
+                        <span>Camping</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-warehouse"></i>
+                        <span>Barns</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-snowflake"></i>
+                        <span>Arctic</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-city"></i>
+                        <span>City</span>
+                    </div>
+
+                    <div class="category">
+                        <i class="fa-solid fa-gem"></i>
+                        <span>Luxe</span>
+                    </div>
+
+                </div>
+
+                <button class="category-arrow">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <button class="filter-btn">
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                    <span>Filters</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+            PROPERTY LISTINGS
+========================================== -->
+
+    <main class="container">
+
+        <section class="property-grid">
+
+            <!-- Card 1 -->
+
+            <article class="property-card">
+
+                <div class="property-image">
+
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&q=80" alt="Property">
+
+                    <button class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="property-info">
+
+                    <div class="property-top">
+
+                        <h3 class="property-title">
+                            Lagos, Nigeria
+                        </h3>
+
+                        <div class="rating">
+
+                            <i class="fa-solid fa-star"></i>
+
+                            <span>4.95</span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="property-location">
+                        Hosted by Yesuf Bello Bala
+                    </p>
+
+                    <p class="property-date">
+                        Jul 20 - Jul 26
+                    </p>
+
+                    <p class="property-price">
+                        <strong>$180</strong> night
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- Card 2 -->
+
+            <article class="property-card">
+
+                <div class="property-image">
+
+                    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=900&q=80" alt="Property">
+
+                    <button class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="property-info">
+
+                    <div class="property-top">
+
+                        <h3 class="property-title">
+                            Cape Town, South Africa
+                        </h3>
+
+                        <div class="rating">
+
+                            <i class="fa-solid fa-star"></i>
+
+                            <span>4.88</span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="property-location">
+                        Hosted by Yesuf Bello Bala
+                    </p>
+
+                    <p class="property-date">
+                        Aug 1 - Aug 8
+                    </p>
+
+                    <p class="property-price">
+                        <strong>$240</strong> night
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- Card 3 -->
+
+            <article class="property-card">
+
+                <div class="property-image">
+
+                    <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?w=900&q=80" alt="Property">
+
+                    <button class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="property-info">
+
+                    <div class="property-top">
+
+                        <h3 class="property-title">
+                            Bali, Indonesia
+                        </h3>
+
+                        <div class="rating">
+
+                            <i class="fa-solid fa-star"></i>
+
+                            <span>4.99</span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="property-location">
+                        Hosted by Yesuf Bello Bala
+                    </p>
+
+                    <p class="property-date">
+                        Sep 4 - Sep 12
+                    </p>
+
+                    <p class="property-price">
+                        <strong>$320</strong> night
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- Card 4 -->
+
+            <article class="property-card">
+
+                <div class="property-image">
+
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=900&q=80" alt="Property">
+
+                    <button class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="property-info">
+
+                    <div class="property-top">
+
+                        <h3 class="property-title">
+                            Santorini, Greece
+                        </h3>
+
+                        <div class="rating">
+
+                            <i class="fa-solid fa-star"></i>
+
+                            <span>4.91</span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="property-location">
+                        Hosted by Yesuf Bello Bala
+                    </p>
+
+                    <p class="property-date">
+                        Oct 9 - Oct 14
+                    </p>
+
+                    <p class="property-price">
+                        <strong>$410</strong> night
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+                    FOOTER
+========================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Support -->
+
+                <div class="footer-column">
+
+                    <h4>Support</h4>
+
+                    <ul>
+
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">AirCover</a></li>
+                        <li><a href="#">Cancellation Options</a></li>
+                        <li><a href="#">Safety Information</a></li>
+                        <li><a href="#">Accessibility</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Hosting -->
+
+                <div class="footer-column">
+
+                    <h4>Hosting</h4>
+
+                    <ul>
+
+                        <li><a href="#">Become a Host</a></li>
+                        <li><a href="#">Host Resources</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                        <li><a href="#">Hosting Responsibly</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Airbnb -->
+
+                <div class="footer-column">
+
+                    <h4>Airbnb</h4>
+
+                    <ul>
+
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Developer -->
+
+                <div class="footer-column">
+
+                    <h4>Developer</h4>
+
+                    <ul>
+
+                        <li>Yesuf Bello Bala</li>
+                        <li>Frontend Developer</li>
+                        <li>University Assignment</li>
+                        <li>HTML • CSS • Bootstrap • Tailwind</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <div>
+
+                    © 2026 Airbnb UI Clone • Designed by
+                    <strong>Yesuf Bello Bala</strong>
+
+                </div>
+
+                <div class="footer-social">
+
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ===========================
+         JavaScript
+    ============================ -->
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/home.js"></script>
+
+</body>
+
+</html>

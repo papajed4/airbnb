@@ -1,0 +1,256 @@
+/* ==========================================================
+   Airbnb UI Clone
+   Global Styles
+   Author: Yesuf Bello Bala
+   ========================================================== */
+
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* ===========================
+   CSS Variables
+=========================== */
+
+:root {
+    --primary: #FF385C;
+    --primary-hover: #E31C5F;
+
+    --black: #222222;
+    --dark: #484848;
+
+    --gray-100: #F7F7F7;
+    --gray-200: #EBEBEB;
+    --gray-300: #DDDDDD;
+    --gray-400: #B0B0B0;
+
+    --white: #FFFFFF;
+
+    --success: #008A05;
+    --warning: #FFB400;
+    --danger: #D93025;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --radius-pill: 999px;
+
+    --shadow-sm: 0 2px 8px rgba(0,0,0,.06);
+    --shadow-md: 0 8px 24px rgba(0,0,0,.08);
+    --shadow-lg: 0 16px 40px rgba(0,0,0,.12);
+
+    --transition: .3s ease;
+}
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--white);
+    color:var(--black);
+    line-height:1.6;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   Typography
+=========================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-weight:600;
+    color:var(--black);
+}
+
+p{
+    color:var(--dark);
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+img{
+    display:block;
+    width:100%;
+    max-width:100%;
+}
+
+button,
+input,
+textarea,
+select{
+    font:inherit;
+    border:none;
+    outline:none;
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.container{
+    width:min(92%,1440px);
+    margin:auto;
+}
+
+.section{
+    padding:60px 0;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:.5rem;
+
+    padding:14px 24px;
+
+    border-radius:var(--radius-pill);
+
+    background:var(--primary);
+    color:var(--white);
+
+    cursor:pointer;
+
+    transition:var(--transition);
+}
+
+.btn:hover{
+    background:var(--primary-hover);
+}
+
+.btn-outline{
+    background:transparent;
+    color:var(--black);
+    border:1px solid var(--gray-300);
+}
+
+.btn-outline:hover{
+    background:var(--gray-100);
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.input{
+    width:100%;
+    padding:15px 18px;
+
+    border:1px solid var(--gray-300);
+    border-radius:var(--radius-md);
+
+    transition:var(--transition);
+}
+
+.input:focus{
+    border-color:var(--black);
+}
+
+/* ===========================
+   Utilities
+=========================== */
+
+.text-center{
+    text-align:center;
+}
+
+.flex{
+    display:flex;
+}
+
+.grid{
+    display:grid;
+}
+
+.hidden{
+    display:none;
+}
+
+.rounded{
+    border-radius:var(--radius-lg);
+}
+
+.shadow{
+    box-shadow:var(--shadow-md);
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:var(--gray-100);
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--gray-300);
+    border-radius:999px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:var(--gray-400);
+}
+
+/* ===========================
+   Text Selection
+=========================== */
+
+::selection{
+    background:var(--primary);
+    color:var(--white);
+}
+
+/* ===========================
+   Focus States
+=========================== */
+
+:focus-visible{
+    outline:2px solid var(--primary);
+    outline-offset:2px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:768px){
+
+    .section{
+        padding:40px 0;
+    }
+
+}
